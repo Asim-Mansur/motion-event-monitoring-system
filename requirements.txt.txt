@@ -1,0 +1,5 @@
+```txt
+fastapi
+uvicorn
+opencv-python
+requests

@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# Logs and generated runtime files
+motion_log.txt
+events.json
+
+# OS files
+.DS_Store
+Thumbs.db
